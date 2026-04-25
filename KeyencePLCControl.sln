@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "plcconnectpc", "plcconnectpc\plcconnectpc.csproj", "{83EA47FB-8512-81EB-F4D8-E416118E0C0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83EA47FB-8512-81EB-F4D8-E416118E0C0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83EA47FB-8512-81EB-F4D8-E416118E0C0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83EA47FB-8512-81EB-F4D8-E416118E0C0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83EA47FB-8512-81EB-F4D8-E416118E0C0B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4925DFA5-9C38-4D17-B8CE-52BBA2F4182C}
+	EndGlobalSection
+EndGlobal

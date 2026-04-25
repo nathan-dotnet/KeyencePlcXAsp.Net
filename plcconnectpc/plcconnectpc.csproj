@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>PickToLightApi</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- FluentModbus removed - PLC uses MC Protocol on port 8501, not Modbus TCP on port 502 -->
+    <PackageReference Include="Microsoft.AspNetCore.SignalR"   Version="1.1.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore"         Version="6.5.0" />
+  </ItemGroup>
+
+</Project>
